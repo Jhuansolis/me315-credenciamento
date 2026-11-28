@@ -6,23 +6,33 @@ Projeto final da disciplina ME315. Aplicação em **Python + Streamlit + SQLite*
 
 ## Equipe
 
-| Nome | Usuário GitHub |
-|------|----------------|
-| Jhuan | @jhuansolis
-| Bento | @bentobotega
-| _____ | @_____
-| _____ | @_____
+| Nome | RA | Usuário GitHub |
+|------|----|----------------|
+| Jhuan Marcos Nunes Solis Silva | ______ | @jhuansolis |
+| Bento Rabello Botega | 186461 | @bentobotega |
+| _____ | ______ | @_____ |
+| _____ | ______ | @_____ |
 
 ## Como rodar
 
 ```bash
-git clone https://github.com/<usuario>/me315-credenciamento.git
+git clone https://github.com/Jhuansolis/me315-credenciamento.git
 cd me315-credenciamento
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+```
+
+Ative o ambiente virtual:
+
+- Linux/macOS: `source .venv/bin/activate`
+- Windows (PowerShell): `.venv\Scripts\activate`
+  (se der erro de política de execução: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`)
+
+```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+O app também está publicado em https://me315-credenciamento-bbxizopjjfkxurbyqmkvc7.streamlit.app/ (senha `1234`).
 
 Testes:
 
