@@ -6,14 +6,12 @@ Projeto final da disciplina ME315. Aplicação em **Python + Streamlit + SQLite*
 
 ## Equipe
 
-| Nome | Usuário GitHub | Módulo principal |
-|------|----------------|------------------|
-| Jhuan | @jhuansolis | 
-| _____ | @_____ | 
-| _____ | @_____ | 
-| _____ | @_____ | 
-
-> Primeira tarefa de cada um: abrir um PR preenchendo sua linha nesta tabela.
+| Nome | Usuário GitHub |
+|------|----------------|
+| Jhuan | @jhuansolis
+| Bento | @bentobotega
+| _____ | @_____
+| _____ | @_____
 
 ## Como rodar
 
