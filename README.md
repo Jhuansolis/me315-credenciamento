@@ -91,5 +91,3 @@ cd lattes_rank
 python -m lattes_rank CURRICULO.html --db ../scimago_etl/scimago.db [--top 4] [--json saida.json]
 python -m pytest -q
 ```
-
-Regras, decisões pendentes e proposta de tabelas futuras estão em [lattes_rank/README.md](lattes_rank/README.md).
