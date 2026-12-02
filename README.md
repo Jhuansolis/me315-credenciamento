@@ -10,8 +10,8 @@ Projeto final da disciplina ME315. Aplicação em **Python + Streamlit + SQLite*
 |------|----|----------------|
 | Jhuan Marcos Nunes Solis Silva | ______ | @jhuansolis |
 | Bento Rabello Botega | 186461 | @bentobotega |
-| _____ | ______ | @_____ |
-| _____ | ______ | @_____ |
+| Rafael Nóbrega Costa| 296730 | @RNobCst |
+| Leonardo Mikhael Lera dos Santos | 266209 | @l266209 |
 
 ## Como rodar
 
