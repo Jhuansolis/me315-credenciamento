@@ -9,7 +9,7 @@ Comparações usam tolerância de 1e-9 por causa de ruído de ponto flutuante
 Também oferece a pré-seleção dos melhores artigos e a remoção de duplicatas
 (mesmo DOI, ou mesmo título normalizado e ano).
 
-Spec: docs/superpowers/specs/2026-11-13-motor-regras-streamlit-design.md (seção 2).
+Regras e decisões: docs/motor-de-regras.md.
 """
 
 import re

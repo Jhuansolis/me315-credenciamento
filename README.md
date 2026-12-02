@@ -52,13 +52,12 @@ sql/schema.sql        definição das tabelas
 scimago_etl/          etapa 1: CSVs do SJR -> banco SQLite (scimago.db é versionado)
 lattes_rank/          etapa 2: Lattes (HTML ou XML) -> artigos com percentil SJR
 tests/                testes com pytest
-docs/                 decisões, perguntas ao professor e especificações
+docs/                 documentação do motor de regras
 ```
 
 ## Regras do credenciamento
 
-Resumo; o detalhe e as decisões estão em
-[docs/superpowers/specs/2026-11-13-motor-regras-streamlit-design.md](docs/superpowers/specs/2026-11-13-motor-regras-streamlit-design.md).
+Resumo; o detalhe e as decisões estão em [docs/motor-de-regras.md](docs/motor-de-regras.md).
 
 - **Artigo X (nota):** cada artigo vale o maior percentil SJR do seu periódico em 2022–2025
   (0 a 1). Contam até 4 artigos distintos; só soma quem tem percentil ≥ 0,25. Apto se a nota
@@ -69,6 +68,23 @@ Resumo; o detalhe e as decisões estão em
 - Artigos duplicados no Lattes contam uma vez. Nenhum dado do usuário é gravado.
 - Com o XML, as licenças e o PcD registrados no Lattes aparecem como lembrete no Artigo Y; os
   campos continuam sendo preenchidos pelo docente.
+
+### Estrutura do motor de regras (`src/regras.py`)
+
+Funções puras, sem Streamlit nem SQLite, testadas em `tests/test_regras.py`. Para mudar uma
+regra, basta trocar um valor de `ParametrosRegras` ou uma função pequena.
+
+| Elemento | Papel |
+|---|---|
+| `ParametrosRegras` | Todos os números das regras (24 meses por licença parental, 24 meses de PcD, arredondamento, máx. 4 artigos, corte 0,25, nota mínima 1,25) |
+| `calcular_nota` | Nota do Artigo X e contribuição de cada artigo; diz se o docente é apto |
+| `preselecionar` | Os 4 melhores artigos (percentil, depois ano mais recente) |
+| `remover_duplicatas` | Mesmo DOI, ou mesmo título normalizado e ano, conta uma vez |
+| `DeclaracaoArtigoY` | Licenças parentais, PcD e meses de licença médica declarados |
+| `janela_de_artigos` | Janela ampliada pelo Artigo Y, com a memória de cálculo mostrada no app |
+
+O fluxo é: `app.py` (interface) → `src/integracao.py` (lê o Lattes e consulta o banco SCImago)
+→ `src/regras.py` (janela, pré-seleção e nota).
 
 ## Deploy no Streamlit Cloud
 
