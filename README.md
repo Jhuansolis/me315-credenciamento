@@ -8,7 +8,7 @@ Projeto final da disciplina ME315. Aplicação em **Python + Streamlit + SQLite*
 
 | Nome | RA | Usuário GitHub |
 |------|----|----------------|
-| Jhuan Marcos Nunes Solis Silva | ______ | @jhuansolis |
+| Jhuan Marcos Nunes Solis Silva | 266349 | @jhuansolis |
 | Bento Rabello Botega | 186461 | @bentobotega |
 | Rafael Nóbrega Costa| 296730 | @RNobCst |
 | Leonardo Mikhael Lera dos Santos | 266209 | @l266209 |
