@@ -93,7 +93,3 @@ python -m pytest -q
 ```
 
 Regras, decisões pendentes e proposta de tabelas futuras estão em [lattes_rank/README.md](lattes_rank/README.md).
-
-## Fluxo de trabalho
-
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de começar. Resumo: ninguém faz commit direto na `main`; toda mudança entra por Pull Request revisado por outra pessoa.
